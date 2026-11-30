@@ -1,5 +1,7 @@
 # All30 — NBA League Hub
 
+*Unofficial fan project. Not affiliated with, sponsored, or endorsed by the NBA or its teams. Player photos via ESPN.*
+
 An interactive, fan-first NBA roster breakdown product built by **Jason Nutt — developer**. Every player, all 30 teams: character-sheet stat cards, fan compare, a free-to-play Payoff Tracker, and the Starting Five Showdown game.
 
 Every player on every team, in one identical format:

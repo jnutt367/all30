@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>All30 — NBA League Hub · Built by Jason Nutt</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@500;700&display=swap" rel="stylesheet">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: 'Quicksand', system-ui, sans-serif; background: #0b1220; color: #eef3f8; min-height: 100vh; }
+  header { padding: 40px 20px 8px; text-align: center; }
+  .brand { font-size: 13px; letter-spacing: 3px; text-transform: uppercase; background: linear-gradient(90deg,#3b82f6,#22c55e); -webkit-background-clip: text; background-clip: text; color: transparent; font-weight: 700; }
+  h1 { font-size: 42px; font-weight: 700; margin: 10px 0 6px; }
+  .sub { color: #9fb3c8; font-size: 16px; max-width: 560px; margin: 0 auto; line-height: 1.5; }
+  main { max-width: 880px; margin: 28px auto 60px; padding: 0 20px; }
+  h2 { font-size: 15px; letter-spacing: 2px; text-transform: uppercase; color: #9fb3c8; margin: 30px 0 12px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill,minmax(240px,1fr)); gap: 14px; }
+  a.card { display: block; text-decoration: none; color: inherit; background: #131f33; border: 1px solid #22344f; border-radius: 14px; padding: 20px; transition: transform .15s, border-color .15s; }
+  a.card:hover { transform: translateY(-2px); border-color: #3b82f6; }
+  .card .team { font-size: 20px; font-weight: 700; }
+  .card .meta { color: #9fb3c8; font-size: 14px; margin-top: 4px; }
+  .card .go { margin-top: 12px; font-weight: 700; font-size: 14px; background: linear-gradient(90deg,#3b82f6,#22c55e); -webkit-background-clip: text; background-clip: text; color: transparent; }
+  .queued { background: #0f1828; border: 1px dashed #22344f; border-radius: 14px; padding: 20px; color: #9fb3c8; }
+  .queued .team { color: #eef3f8; font-weight: 700; font-size: 17px; }
+  footer { text-align: center; color: #64748b; font-size: 13px; padding: 0 20px 36px; }
+</style>
+</head>
+<body>
+<header>
+  <div class="brand">Jason Nutt · Developer</div>
+  <h1>All30</h1>
+  <p class="sub">Every player, every team — career, last season, and this season in one identical format. Search, compare, and play Fan Picks. Built in batches by division, Southeast first.</p>
+</header>
+<main>
+  <h2>Live now</h2>
+  <div class="grid">
+    <a class="card" href="teams/orlando-magic.html">
+      <div class="team">Orlando Magic</div>
+      <div class="meta">Southeast · 18 players · our favorite</div>
+      <div class="go">Open the breakdown →</div>
+    </a>
+    <a class="card" href="teams/sacramento-kings.html">
+      <div class="team">Sacramento Kings</div>
+      <div class="meta">Pacific · 18 players</div>
+      <div class="go">Open the breakdown →</div>
+    </a>
+  </div>
+  <h2>Batch 1 — Southeast · data compiled, pages building</h2>
+  <div class="grid">
+    <div class="queued"><div class="team">Atlanta Hawks</div><div class="meta">18 players compiled</div></div>
+    <div class="queued"><div class="team">Charlotte Hornets</div><div class="meta">18 players compiled</div></div>
+    <div class="queued"><div class="team">Miami Heat</div><div class="meta">17 players compiled</div></div>
+    <div class="queued"><div class="team">Washington Wizards</div><div class="meta">18 players compiled</div></div>
+  </div>
+  <h2>Queued by division</h2>
+  <div class="grid">
+    <div class="queued"><div class="team">Atlantic</div><div class="meta">Celtics · Knicks · 76ers · Nets · Raptors</div></div>
+    <div class="queued"><div class="team">Central</div><div class="meta">Cavaliers · Pacers · Bulls · Pistons · Bucks</div></div>
+    <div class="queued"><div class="team">Pacific</div><div class="meta">Lakers · Warriors · Clippers · Suns (Kings live)</div></div>
+    <div class="queued"><div class="team">Northwest</div><div class="meta">Thunder · Nuggets · Timberwolves · Jazz · Trail Blazers</div></div>
+    <div class="queued"><div class="team">Southwest</div><div class="meta">Spurs · Mavericks · Rockets · Grizzlies · Pelicans</div></div>
+  </div>
+</main>
+<footer>Built by Jason Nutt — developer · Stats snapshot Nov 30, 2026 · Free-to-play Fan Picks coming to the game layer — no real-money betting</footer>
+</body>
+</html>

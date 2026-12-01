@@ -202,6 +202,24 @@
         .all30-brand .all30-mark{height:50px}
         .all30-brand .all30-word{height:32px}
       }
+      /* ===== TEAM IDENTITY v1 — MILWAUKEE BUCKS · motif: Great Lakes waves =====
+         All30 Team Design System (see all30-brand/TEAM-DESIGN-SYSTEM.md).
+         Design layer only: palette + typography + generic pattern.
+         No logos, no official wordmarks — color, type and pattern only. */
+      .hero{background:linear-gradient(158deg,#0a3520 0%,#041a0e 55%,#020d06 100%)}
+      .hero::before{background:repeating-radial-gradient(circle at 50% -34%,transparent 0 52px,rgba(238,232,213,.065) 52px 54px)}
+      .hero::after{height:6px;background:linear-gradient(90deg,#00471b 0%,#3aa564 100%)}
+      .hero-in{padding:46px 20px 40px}
+      .hero h1{font-size:clamp(3.05rem,8.6vw,5.9rem);letter-spacing:.005em;text-shadow:0 4px 28px rgba(0,0,0,.38)}
+      .hero h1 .blue{color:#3aa564}
+      .hero .sub{color:#cfe3d2}
+      .section-head{position:relative;padding-left:16px}
+      .section-head::before{content:"";position:absolute;left:0;top:.16em;bottom:.14em;width:6px;border-radius:3px;background:linear-gradient(180deg,#3aa564,#00471b)}
+      thead th{background:#002a0f;color:#fff;border-bottom:3px solid #d8d2b8}
+      thead th .dir{color:#3aa564}
+      thead th button:hover{color:#3aa564}
+      @media (max-width:560px){.hero-in{padding:36px 20px 32px}}
+      /* ===== /TEAM IDENTITY v1 — MILWAUKEE BUCKS ===== */
     </style>
   </head>
   <body>

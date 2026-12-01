@@ -202,6 +202,24 @@
         .all30-brand .all30-mark{height:50px}
         .all30-brand .all30-word{height:32px}
       }
+      /* ===== TEAM IDENTITY v1 — LOS ANGELES LAKERS · motif: Center court =====
+         All30 Team Design System (see all30-brand/TEAM-DESIGN-SYSTEM.md).
+         Design layer only: palette + typography + generic pattern.
+         No logos, no official wordmarks — color, type and pattern only. */
+      .hero{background:linear-gradient(158deg,#341a5e 0%,#1a0b33 55%,#0c0518 100%)}
+      .hero::before{background:radial-gradient(circle at 84% 34%,transparent 116px,rgba(253,185,39,.17) 117px,rgba(253,185,39,.17) 120px,transparent 121px),repeating-linear-gradient(0deg,transparent 0 92px,rgba(255,255,255,.04) 92px 94px)}
+      .hero::after{height:6px;background:linear-gradient(90deg,#552583 0%,#fdb927 100%)}
+      .hero-in{padding:46px 20px 40px}
+      .hero h1{font-size:clamp(3.05rem,8.6vw,5.9rem);letter-spacing:.005em;text-shadow:0 4px 28px rgba(0,0,0,.38)}
+      .hero h1 .blue{color:#9061c9}
+      .hero .sub{color:#ddd0f2}
+      .section-head{position:relative;padding-left:16px}
+      .section-head::before{content:"";position:absolute;left:0;top:.16em;bottom:.14em;width:6px;border-radius:3px;background:linear-gradient(180deg,#9061c9,#552583)}
+      thead th{background:#2a1245;color:#fff;border-bottom:3px solid #fdb927}
+      thead th .dir{color:#9061c9}
+      thead th button:hover{color:#9061c9}
+      @media (max-width:560px){.hero-in{padding:36px 20px 32px}}
+      /* ===== /TEAM IDENTITY v1 — LOS ANGELES LAKERS ===== */
     </style>
   </head>
   <body>

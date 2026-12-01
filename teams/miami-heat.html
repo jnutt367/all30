@@ -207,6 +207,24 @@
         .all30-brand .all30-mark{height:50px}
         .all30-brand .all30-word{height:32px}
       }
+      /* ===== TEAM IDENTITY v1 — MIAMI HEAT · motif: Heat glow =====
+         All30 Team Design System (see all30-brand/TEAM-DESIGN-SYSTEM.md).
+         Design layer only: palette + typography + generic pattern.
+         No logos, no official wordmarks — color, type and pattern only. */
+      .hero{background:linear-gradient(158deg,#1c0208 0%,#0c0508 55%,#050203 100%)}
+      .hero::before{background:radial-gradient(95% 70% at 50% 118%,rgba(249,160,27,.30),rgba(224,58,95,.13) 46%,transparent 72%),radial-gradient(55% 38% at 88% -12%,rgba(152,0,46,.40),transparent 70%)}
+      .hero::after{height:6px;background:linear-gradient(90deg,#98002e 0%,#f9a01b 100%)}
+      .hero-in{padding:46px 20px 40px}
+      .hero h1{font-size:clamp(3.05rem,8.6vw,5.9rem);letter-spacing:.005em;text-shadow:0 4px 28px rgba(0,0,0,.38)}
+      .hero h1 .red{color:#e03a5f}
+      .hero .sub{color:#f2cdd4}
+      .section-head{position:relative;padding-left:16px}
+      .section-head::before{content:"";position:absolute;left:0;top:.16em;bottom:.14em;width:6px;border-radius:3px;background:linear-gradient(180deg,#e03a5f,#98002e)}
+      thead th{background:#6d0021;color:#fff;border-bottom:3px solid #f9a01b}
+      thead th .dir{color:#e03a5f}
+      thead th button:hover{color:#e03a5f}
+      @media (max-width:560px){.hero-in{padding:36px 20px 32px}}
+      /* ===== /TEAM IDENTITY v1 — MIAMI HEAT ===== */
     </style>
   </head>
   <body>

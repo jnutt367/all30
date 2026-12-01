@@ -574,7 +574,7 @@
       function renderCount(){
         var n = PLAYERS.filter(visible).length;
         document.getElementById("countLine").textContent =
-          "Showing " + n + " of 17 players · " + SEASON_LABEL[state.season] + " line · sorted by " + state.sortKey.toUpperCase() +
+          "Showing " + n + " of " + PLAYERS.length + " players · " + SEASON_LABEL[state.season] + " line · sorted by " + state.sortKey.toUpperCase() +
           (state.sortDir === -1 ? " (high to low)" : " (low to high)") + " · green number = team best";
       }
 

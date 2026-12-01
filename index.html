@@ -80,6 +80,7 @@
   .ticker{border-top:1px solid var(--line-soft);border-bottom:1px solid var(--line-soft);background:rgba(255,255,255,.02);overflow:hidden}
   .ticker-in{display:flex;align-items:stretch;max-width:100%}
   .ticker-label{flex:0 0 auto;display:flex;align-items:center;padding:10px 16px;font-size:12px;font-weight:700;letter-spacing:1.8px;text-transform:uppercase;color:#06130a;background:var(--grad);z-index:2}
+  .ticker-label .tl-compact{display:none}
   .ticker-view{overflow:hidden;flex:1;-webkit-mask-image:linear-gradient(90deg,transparent,#000 4%,#000 96%,transparent);mask-image:linear-gradient(90deg,transparent,#000 4%,#000 96%,transparent)}
   .ticker-track{display:inline-flex;gap:0;white-space:nowrap;padding:11px 0;animation:tick 46s linear infinite;will-change:transform}
   .ticker:hover .ticker-track{animation-play-state:paused}
@@ -163,7 +164,9 @@
     .topnav a[href="#honest"]{display:none}
     .brand{font-size:19px;gap:8px}
     .brand img{height:29px}
-    .ticker-label{display:none}
+    .ticker-label{padding:10px 10px;font-size:11px;letter-spacing:1.2px}
+    .ticker-label .tl-full{display:none}
+    .ticker-label .tl-compact{display:inline}
     main section{padding:44px 0 4px}
     .stat{min-width:100px;padding:12px 14px 10px}
     .stat b{font-size:32px}
@@ -220,7 +223,7 @@
 
 <div class="ticker" aria-label="2025-26 leaders from the live teams">
   <div class="ticker-in">
-    <div class="ticker-label" aria-hidden="true">2025-26 Leaders</div>
+    <div class="ticker-label" aria-hidden="true"><span class="tl-full">2025-26 Leaders · Live Teams</span><span class="tl-compact">2025-26 · Live Teams</span></div>
     <div class="ticker-view">
       <div class="ticker-track">
         <span><span class="tick"><span class="tick-cat">PPG</span> Jaylen Brown <span class="tick-team">PHI</span> <strong>28.7</strong></span>
@@ -252,7 +255,7 @@
 
 <div class="ticker gold" aria-label="2026-27 leaders from the live teams">
   <div class="ticker-in">
-    <div class="ticker-label" aria-hidden="true">2026-27 Leaders</div>
+    <div class="ticker-label" aria-hidden="true"><span class="tl-full">2026-27 Leaders · Live Teams</span><span class="tl-compact">2026-27 · Live Teams</span></div>
     <div class="ticker-view">
       <div class="ticker-track">
         <span><span class="tick"><span class="tick-cat">PPG</span> Giannis Antetokounmpo <span class="tick-team">MIA</span> <strong>28.5</strong></span>

@@ -239,20 +239,23 @@
   /* === victory celebrations === */
   .battle-block{position:relative}
   .tag-even{font-family:Oswald,sans-serif;font-size:11px;letter-spacing:.08em;padding:3px 9px;border-radius:999px;background:rgba(148,184,255,.13);color:#a9c6f5;border:1px solid rgba(148,184,255,.45)}
-  .swish{position:absolute;top:2px;right:12px;width:104px;height:88px;pointer-events:none;z-index:3}
-  .sw-ball{position:absolute;left:50%;top:-4px;width:22px;height:22px;margin-left:-11px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#ffb066,#e07b2a 60%,#b85a17);box-shadow:inset 0 0 0 2px rgba(90,40,5,.55);animation:swBall 1s ease-in both}
-  .sw-rim{position:absolute;left:50%;top:36px;width:56px;height:10px;margin-left:-28px;border:3px solid #d8572a;border-radius:50%}
-  .sw-net{position:absolute;left:50%;top:44px;width:44px;height:30px;margin-left:-22px;background:repeating-linear-gradient(45deg,rgba(240,240,235,.85) 0 2px,transparent 2px 8px),repeating-linear-gradient(-45deg,rgba(240,240,235,.85) 0 2px,transparent 2px 8px);clip-path:polygon(0 0,100% 0,82% 100%,18% 100%);transform-origin:top center;animation:swNet 1s ease both}
-  .sw-word{position:absolute;left:50%;top:70px;transform:translateX(-50%);font-family:Oswald,sans-serif;font-weight:700;letter-spacing:.22em;color:var(--gold);font-size:13px;text-shadow:0 2px 10px rgba(0,0,0,.65);animation:swWord 1s ease both}
-  .swish.fast .sw-ball,.swish.fast .sw-net,.swish.fast .sw-word{animation-duration:.55s}
-  @keyframes swBall{0%{transform:translateY(-28px);opacity:0}18%{opacity:1}55%{transform:translateY(32px)}76%{transform:translateY(54px) scale(.92)}100%{transform:translateY(70px);opacity:0}}
-  @keyframes swNet{0%,45%{transform:scaleY(1)}65%{transform:scaleY(1.3) skewX(3deg)}82%{transform:scaleY(.93) skewX(-2deg)}100%{transform:scaleY(1)}}
-  @keyframes swWord{0%,38%{opacity:0;transform:translateX(-50%) scale(.7)}58%{opacity:1;transform:translateX(-50%) scale(1.1)}78%{transform:translateX(-50%) scale(1)}100%{opacity:0}}
+  .swish{position:absolute;inset:0;pointer-events:none;z-index:5;overflow:hidden}
+  .sw-ball{position:absolute;left:50%;top:8px;width:46px;height:46px;margin-left:-23px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#ffb066,#e07b2a 60%,#b85a17);box-shadow:inset 0 0 0 3px rgba(90,40,5,.55),0 6px 18px rgba(0,0,0,.45);animation:swBall 1.35s ease-in both}
+  .sw-rim{position:absolute;left:50%;top:76px;width:122px;height:19px;margin-left:-61px;border:5px solid #d8572a;border-radius:50%;box-shadow:0 3px 8px rgba(0,0,0,.4)}
+  .sw-net{position:absolute;left:50%;top:92px;width:98px;height:68px;margin-left:-49px;background:repeating-linear-gradient(45deg,rgba(240,240,235,.9) 0 3px,transparent 3px 11px),repeating-linear-gradient(-45deg,rgba(240,240,235,.9) 0 3px,transparent 3px 11px);clip-path:polygon(0 0,100% 0,82% 100%,18% 100%);transform-origin:top center;animation:swNet 1.35s ease both}
+  .sw-word{position:absolute;left:50%;top:170px;transform:translateX(-50%);font-family:Oswald,sans-serif;font-weight:700;letter-spacing:.18em;color:var(--gold);font-size:clamp(27px,7.5vw,38px);text-shadow:0 3px 16px rgba(0,0,0,.75),0 0 26px rgba(227,197,101,.35);animation:swWord 1.35s ease both}
+  @keyframes swBall{0%{transform:translateY(-52px);opacity:0}14%{opacity:1}50%{transform:translateY(52px)}70%{transform:translateY(96px) scale(.93)}100%{transform:translateY(158px);opacity:0}}
+  @keyframes swNet{0%,42%{transform:scaleY(1)}62%{transform:scaleY(1.32) skewX(3deg)}80%{transform:scaleY(.93) skewX(-2deg)}100%{transform:scaleY(1)}}
+  @keyframes swWord{0%,36%{opacity:0;transform:translateX(-50%) scale(.65)}56%{opacity:1;transform:translateX(-50%) scale(1.12)}76%{transform:translateX(-50%) scale(1)}100%{opacity:0}}
+  .battle-block.win-pulse{animation:blkPulse 1.35s ease both}
+  @keyframes blkPulse{0%{box-shadow:0 0 0 0 rgba(227,197,101,0)}22%{box-shadow:0 0 0 3px rgba(227,197,101,.9),0 0 30px rgba(227,197,101,.4);border-color:var(--gold)}100%{box-shadow:0 0 0 0 rgba(227,197,101,0)}}
+  .sound-toggle{margin-top:14px;display:inline-block;font-family:Oswald,sans-serif;font-size:13px;font-weight:700;letter-spacing:.08em;padding:8px 16px;border-radius:999px;border:1px solid rgba(227,197,101,.6);background:rgba(227,197,101,.12);color:var(--gold);cursor:pointer}
+  .sound-toggle[aria-pressed="false"]{border-color:var(--border);background:rgba(255,255,255,.05);color:var(--muted)}
   .verdict-card.cel-host{position:relative;overflow:hidden}
   .celebration{position:absolute;inset:0;z-index:6;border-radius:inherit;overflow:hidden;cursor:pointer;animation:celIn .3s ease both}
   .celebration.cel-out{opacity:0;transition:opacity .32s ease}
-  .cel-dark{position:absolute;inset:0;background:radial-gradient(120% 95% at 50% 0%,transparent 26%,rgba(3,6,12,.6) 100%);animation:celFade 3.4s ease both}
-  .cel-spot{position:absolute;top:-22%;left:50%;width:360px;height:155%;transform:translateX(-50%);background:linear-gradient(rgba(255,238,175,.22),transparent 68%);clip-path:polygon(43% 0,57% 0,100% 100%,0 100%);mix-blend-mode:screen;animation:celSpot 3.4s ease both}
+  .cel-dark{position:absolute;inset:0;background:radial-gradient(120% 95% at 50% 0%,transparent 26%,rgba(3,6,12,.6) 100%);animation:celFade 4.6s ease both}
+  .cel-spot{position:absolute;top:-22%;left:50%;width:360px;height:155%;transform:translateX(-50%);background:linear-gradient(rgba(255,238,175,.22),transparent 68%);clip-path:polygon(43% 0,57% 0,100% 100%,0 100%);mix-blend-mode:screen;animation:celSpot 4.6s ease both}
   .cel-banner{position:absolute;top:0;left:50%;width:min(88%,440px);transform:translateX(-50%);animation:celDrop .85s cubic-bezier(.2,1.35,.4,1) .25s both}
   .cel-banner::before,.cel-banner::after{content:"";position:absolute;top:0;width:2px;height:16px;background:rgba(227,197,101,.75)}
   .cel-banner::before{left:26px}.cel-banner::after{right:26px}
@@ -262,7 +265,7 @@
   .cel-banner-in b{display:block;font-family:Oswald,sans-serif;font-weight:700;font-size:clamp(21px,5.2vw,28px);line-height:1.15;margin-top:5px}
   .cel-sub{display:block;color:#c4d2ea;font-size:13px;font-weight:600;margin-top:4px}
   .cel-stamp{position:absolute;right:14px;bottom:56px;font-family:Oswald,sans-serif;font-weight:700;letter-spacing:.14em;font-size:15px;color:#ffb59d;border:3px solid #ff7a59;border-radius:8px;padding:4px 11px;background:rgba(24,9,4,.4);transform:rotate(-9deg);animation:celStamp .35s ease 1.05s both}
-  .cel-crowd{position:absolute;left:0;right:0;bottom:-4px;height:52px;animation:celCrowd 3.4s ease both}
+  .cel-crowd{position:absolute;left:0;right:0;bottom:-4px;height:52px;animation:celCrowd 4.6s ease both}
   .cel-crowd svg{width:100%;height:100%;display:block}
   .cel-crowd svg *{fill:#04070e}
   .cel-skip{position:absolute;top:8px;right:11px;font-size:11px;font-weight:700;letter-spacing:.06em;color:rgba(230,238,250,.75)}
@@ -275,6 +278,7 @@
   @media (prefers-reduced-motion: reduce){
     .sw-ball,.sw-net{animation:none !important;opacity:0 !important}
     .sw-word{animation:celIn .3s ease both !important;transform:translateX(-50%)}
+    .battle-block.win-pulse{animation:none !important}
     .cel-dark,.cel-spot,.cel-crowd{animation:celIn .3s ease both !important}
     .cel-banner{animation:celIn .3s ease both !important;transform:translateX(-50%)}
     .cel-stamp{animation:celIn .3s ease both !important}
@@ -310,6 +314,7 @@
     <h1>Play the Test Build</h1>
     <p>Draft a starting five straight off the Character Sheets, battle position by position on real stat lines, challenge a friend with a link, and track free-point picks — the same games as the All30 hub, right here on the site.</p>
     <span class="testflag">Test build — your lineups, battles and points save in this browser only. No accounts, no money, points only.</span>
+    <br><button class="sound-toggle" id="sound-toggle" aria-pressed="true" aria-label="Toggle game sound">🔊 Sound: On</button>
   </div>
 </div>
 
@@ -974,6 +979,7 @@ function revealStep() {
   blk.classList.add('land');
   $('battle-blocks').appendChild(blk);
   celebrateBlock(blk, r, false);
+  focusEl(blk);
   $('live-score').textContent = liveScoreText();
   $('live-verdict').textContent = 'Battles revealed: ' + B.slotResults.length + ' of 5' + (idx === 1 ? ' — halftime is next.' : '');
   B.timers.push(setTimeout(revealStep, 750));
@@ -1005,6 +1011,85 @@ function skipReveal() {
   }
   finishBattle();
 }
+/* ================= sound — synthesized with WebAudio, zero audio files ================= */
+let AC = null, noiseBuf = null;
+const REDUCED_MOTION = !!(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches);
+function soundOn() { return store.sound !== false; }
+function audioUnlock() {
+  if (!soundOn()) return null;
+  try {
+    if (!AC) { const Ctor = window.AudioContext || window.webkitAudioContext; if (!Ctor) return null; AC = new Ctor(); }
+    if (AC.state === 'suspended') AC.resume();
+  } catch (e) {}
+  return AC;
+}
+/* Mobile autoplay law: the context is only ever created/resumed inside a real tap. */
+document.addEventListener('pointerdown', audioUnlock);
+document.addEventListener('click', audioUnlock);
+function getNoiseBuf() {
+  if (noiseBuf) return noiseBuf;
+  const len = Math.max(1, Math.floor(AC.sampleRate * 1.2));
+  noiseBuf = AC.createBuffer(1, len, AC.sampleRate);
+  const ch = noiseBuf.getChannelData(0);
+  for (let i = 0; i < len; i++) ch[i] = Math.random() * 2 - 1;
+  return noiseBuf;
+}
+function noiseSrc() { const s = AC.createBufferSource(); s.buffer = getNoiseBuf(); s.loop = true; return s; }
+function sndSwish() {
+  if (!soundOn() || !AC || AC.state !== 'running') return;
+  try {
+    const t = AC.currentTime;
+    const src = noiseSrc();
+    const bp = AC.createBiquadFilter(); bp.type = 'bandpass'; bp.Q.value = 1.1;
+    bp.frequency.setValueAtTime(1600, t);
+    bp.frequency.exponentialRampToValueAtTime(420, t + 0.32);
+    const g = AC.createGain();
+    g.gain.setValueAtTime(0.0001, t);
+    g.gain.exponentialRampToValueAtTime(0.5, t + 0.07);
+    g.gain.exponentialRampToValueAtTime(0.0001, t + 0.38);
+    src.connect(bp); bp.connect(g); g.connect(AC.destination);
+    src.start(t); src.stop(t + 0.42);
+  } catch (e) {}
+}
+function sndWin() {
+  if (!soundOn() || !AC || AC.state !== 'running') return;
+  try {
+    const t = AC.currentTime;
+    /* the buzzer — two detuned saws through a lowpass, about a second */
+    const lp = AC.createBiquadFilter(); lp.type = 'lowpass'; lp.frequency.value = 900;
+    const bg = AC.createGain();
+    bg.gain.setValueAtTime(0.0001, t);
+    bg.gain.exponentialRampToValueAtTime(0.22, t + 0.03);
+    bg.gain.setValueAtTime(0.22, t + 0.8);
+    bg.gain.exponentialRampToValueAtTime(0.0001, t + 1.05);
+    [196, 208].forEach(fr => { const o = AC.createOscillator(); o.type = 'sawtooth'; o.frequency.value = fr; o.connect(lp); o.start(t); o.stop(t + 1.1); });
+    lp.connect(bg); bg.connect(AC.destination);
+    /* the crowd — a noise swell that rises under the buzzer and settles */
+    const src = noiseSrc();
+    const clp = AC.createBiquadFilter(); clp.type = 'lowpass'; clp.frequency.value = 750;
+    const cg = AC.createGain();
+    cg.gain.setValueAtTime(0.0001, t + 0.1);
+    cg.gain.exponentialRampToValueAtTime(0.34, t + 1.1);
+    cg.gain.setValueAtTime(0.34, t + 2.2);
+    cg.gain.exponentialRampToValueAtTime(0.0001, t + 3.6);
+    src.connect(clp); clp.connect(cg); cg.connect(AC.destination);
+    src.start(t + 0.1); src.stop(t + 3.7);
+  } catch (e) {}
+}
+function renderSoundToggle() {
+  const b = $('sound-toggle'); if (!b) return;
+  const on = soundOn();
+  b.textContent = on ? '🔊 Sound: On' : '🔇 Sound: Off';
+  b.setAttribute('aria-pressed', on ? 'true' : 'false');
+}
+{ const st = $('sound-toggle'); if (st) st.addEventListener('click', () => { store.sound = !soundOn(); save(); renderSoundToggle(); if (soundOn()) audioUnlock(); }); renderSoundToggle(); }
+window.__all30snd = { ctx: () => AC, unlock: audioUnlock, swish: sndSwish, win: sndWin, on: soundOn };
+/* Draw the eye: keep the viewport where the action is. */
+function focusEl(el) {
+  if (!el || typeof el.scrollIntoView !== 'function') return;
+  try { el.scrollIntoView({ behavior: REDUCED_MOTION ? 'auto' : 'smooth', block: 'center' }); } catch (e) { try { el.scrollIntoView(); } catch (e2) {} }
+}
+
 /* ================= celebrations ================= */
 function celebrateBlock(blk, r, fast) {
   if (!blk || !r || !B) return;
@@ -1015,12 +1100,15 @@ function celebrateBlock(blk, r, fast) {
   }
   const celeb = (r.winner === 'a' && B.cfg.celebrateA) || (r.winner === 'b' && B.cfg.celebrateB);
   if (!celeb || r.forfeit) return;
+  if (fast) return; /* skip mode: no stacked swishes, no stacked noise — the win sound alone closes it */
   const d = document.createElement('div');
-  d.className = 'swish' + (fast ? ' fast' : '');
+  d.className = 'swish';
   d.setAttribute('aria-hidden', 'true');
   d.innerHTML = '<span class="sw-ball"></span><span class="sw-rim"></span><span class="sw-net"></span><span class="sw-word">SWISH</span>';
   blk.appendChild(d);
-  setTimeout(() => d.remove(), fast ? 650 : 1150);
+  blk.classList.add('win-pulse');
+  sndSwish();
+  setTimeout(() => { d.remove(); blk.classList.remove('win-pulse'); }, 1500);
 }
 function playWinCelebration(res) {
   const card = document.querySelector('#verdict-area .verdict-card');
@@ -1047,9 +1135,10 @@ function playWinCelebration(res) {
     '<div class="cel-crowd"><svg viewBox="0 0 720 60" preserveAspectRatio="none" aria-hidden="true">' + heads + '</svg></div>' +
     '<span class="cel-skip">Tap to skip</span>';
   card.appendChild(layer);
+  sndWin(); /* buzzer + crowd, synced to the banner drop */
   const kill = () => { layer.classList.add('cel-out'); setTimeout(() => layer.remove(), 340); };
   layer.addEventListener('click', kill);
-  setTimeout(() => { if (layer.isConnected) kill(); }, 3450);
+  setTimeout(() => { if (layer.isConnected) kill(); }, 4600);
 }
 function subOptions(side) {
   const five = side === 'a' ? B.aFive : B.bFive;
@@ -1114,6 +1203,7 @@ function finishBattle() {
   flagBlocks(res);
   $('verdict-area').innerHTML = verdictHTML(res, B.cfg, B);
   wireVerdictButtons(res, B.cfg, B);
+  focusEl(document.querySelector('#verdict-area .verdict-card'));
   const playerWin = (res.winner === 'a' && B.cfg.celebrateA) || (res.winner === 'b' && B.cfg.celebrateB);
   if (playerWin) playWinCelebration(res);
   if (!B.cfg.noRecord) {

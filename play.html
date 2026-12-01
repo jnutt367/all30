@@ -227,6 +227,59 @@
   .challenge-banner{border:1px solid rgba(227,197,101,.6);background:linear-gradient(160deg,rgba(227,197,101,.13),rgba(227,197,101,.03));border-radius:16px;padding:16px 18px;margin:16px 0}
   .challenge-banner h3{font-size:20px}
   .challenge-banner p{color:var(--muted);margin-top:6px;font-size:14.5px}
+  /* === draft picker framing === */
+  .pick-head{border:1px solid rgba(125,180,255,.55);border-left:5px solid #7db4ff;background:linear-gradient(160deg,rgba(125,180,255,.14),rgba(125,180,255,.03));border-radius:12px;padding:11px 13px;margin-bottom:10px;text-align:left}
+  .pick-head b{font-family:Oswald,sans-serif;font-size:18px;letter-spacing:.04em;color:#cfe4ff;display:block}
+  .pick-head span{color:var(--muted);font-size:12.5px;font-weight:600;line-height:1.45;display:block;margin-top:3px}
+  .pick-head .lg-gold{color:var(--gold)} .pick-head .lg-blue{color:#a9c6f5}
+  .pos-badge{display:inline-block;font-family:Oswald,sans-serif;font-size:11px;font-weight:700;letter-spacing:.07em;background:var(--gold);color:#141414;border-radius:6px;padding:2px 7px;margin-right:6px;vertical-align:1px}
+  .slot-chip.now{background:rgba(125,180,255,.22);color:#cfe4ff;border-color:#7db4ff;font-weight:700}
+  /* === pre-game swap === */
+  .halftime.pregame{border-color:rgba(125,180,255,.75);background:linear-gradient(160deg,rgba(125,180,255,.13),rgba(125,180,255,.03))}
+  /* === victory celebrations === */
+  .battle-block{position:relative}
+  .tag-even{font-family:Oswald,sans-serif;font-size:11px;letter-spacing:.08em;padding:3px 9px;border-radius:999px;background:rgba(148,184,255,.13);color:#a9c6f5;border:1px solid rgba(148,184,255,.45)}
+  .swish{position:absolute;top:2px;right:12px;width:104px;height:88px;pointer-events:none;z-index:3}
+  .sw-ball{position:absolute;left:50%;top:-4px;width:22px;height:22px;margin-left:-11px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#ffb066,#e07b2a 60%,#b85a17);box-shadow:inset 0 0 0 2px rgba(90,40,5,.55);animation:swBall 1s ease-in both}
+  .sw-rim{position:absolute;left:50%;top:36px;width:56px;height:10px;margin-left:-28px;border:3px solid #d8572a;border-radius:50%}
+  .sw-net{position:absolute;left:50%;top:44px;width:44px;height:30px;margin-left:-22px;background:repeating-linear-gradient(45deg,rgba(240,240,235,.85) 0 2px,transparent 2px 8px),repeating-linear-gradient(-45deg,rgba(240,240,235,.85) 0 2px,transparent 2px 8px);clip-path:polygon(0 0,100% 0,82% 100%,18% 100%);transform-origin:top center;animation:swNet 1s ease both}
+  .sw-word{position:absolute;left:50%;top:70px;transform:translateX(-50%);font-family:Oswald,sans-serif;font-weight:700;letter-spacing:.22em;color:var(--gold);font-size:13px;text-shadow:0 2px 10px rgba(0,0,0,.65);animation:swWord 1s ease both}
+  .swish.fast .sw-ball,.swish.fast .sw-net,.swish.fast .sw-word{animation-duration:.55s}
+  @keyframes swBall{0%{transform:translateY(-28px);opacity:0}18%{opacity:1}55%{transform:translateY(32px)}76%{transform:translateY(54px) scale(.92)}100%{transform:translateY(70px);opacity:0}}
+  @keyframes swNet{0%,45%{transform:scaleY(1)}65%{transform:scaleY(1.3) skewX(3deg)}82%{transform:scaleY(.93) skewX(-2deg)}100%{transform:scaleY(1)}}
+  @keyframes swWord{0%,38%{opacity:0;transform:translateX(-50%) scale(.7)}58%{opacity:1;transform:translateX(-50%) scale(1.1)}78%{transform:translateX(-50%) scale(1)}100%{opacity:0}}
+  .verdict-card.cel-host{position:relative;overflow:hidden}
+  .celebration{position:absolute;inset:0;z-index:6;border-radius:inherit;overflow:hidden;cursor:pointer;animation:celIn .3s ease both}
+  .celebration.cel-out{opacity:0;transition:opacity .32s ease}
+  .cel-dark{position:absolute;inset:0;background:radial-gradient(120% 95% at 50% 0%,transparent 26%,rgba(3,6,12,.6) 100%);animation:celFade 3.4s ease both}
+  .cel-spot{position:absolute;top:-22%;left:50%;width:360px;height:155%;transform:translateX(-50%);background:linear-gradient(rgba(255,238,175,.22),transparent 68%);clip-path:polygon(43% 0,57% 0,100% 100%,0 100%);mix-blend-mode:screen;animation:celSpot 3.4s ease both}
+  .cel-banner{position:absolute;top:0;left:50%;width:min(88%,440px);transform:translateX(-50%);animation:celDrop .85s cubic-bezier(.2,1.35,.4,1) .25s both}
+  .cel-banner::before,.cel-banner::after{content:"";position:absolute;top:0;width:2px;height:16px;background:rgba(227,197,101,.75)}
+  .cel-banner::before{left:26px}.cel-banner::after{right:26px}
+  .cel-banner-in{margin-top:14px;background:linear-gradient(170deg,#1e3c73,#11234a);border:2px solid var(--gold);border-radius:12px;padding:15px 14px 13px;text-align:center;box-shadow:0 18px 36px rgba(0,0,0,.55)}
+  .cel-banner-in::after{content:"";display:block;margin-top:10px;border-bottom:3px dashed rgba(227,197,101,.65)}
+  .cel-kicker{display:block;font-family:Oswald,sans-serif;font-size:11px;letter-spacing:.16em;color:var(--gold)}
+  .cel-banner-in b{display:block;font-family:Oswald,sans-serif;font-weight:700;font-size:clamp(21px,5.2vw,28px);line-height:1.15;margin-top:5px}
+  .cel-sub{display:block;color:#c4d2ea;font-size:13px;font-weight:600;margin-top:4px}
+  .cel-stamp{position:absolute;right:14px;bottom:56px;font-family:Oswald,sans-serif;font-weight:700;letter-spacing:.14em;font-size:15px;color:#ffb59d;border:3px solid #ff7a59;border-radius:8px;padding:4px 11px;background:rgba(24,9,4,.4);transform:rotate(-9deg);animation:celStamp .35s ease 1.05s both}
+  .cel-crowd{position:absolute;left:0;right:0;bottom:-4px;height:52px;animation:celCrowd 3.4s ease both}
+  .cel-crowd svg{width:100%;height:100%;display:block}
+  .cel-crowd svg *{fill:#04070e}
+  .cel-skip{position:absolute;top:8px;right:11px;font-size:11px;font-weight:700;letter-spacing:.06em;color:rgba(230,238,250,.75)}
+  @keyframes celIn{from{opacity:0}to{opacity:1}}
+  @keyframes celFade{0%{opacity:0}12%{opacity:1}82%{opacity:1}100%{opacity:.92}}
+  @keyframes celSpot{0%{transform:translateX(-50%) rotate(-9deg);opacity:0}14%{opacity:1}55%{transform:translateX(-50%) rotate(7deg)}100%{transform:translateX(-50%) rotate(0deg);opacity:.9}}
+  @keyframes celDrop{0%{transform:translate(-50%,-112%) rotate(1.6deg)}62%{transform:translate(-50%,2%) rotate(-1deg)}82%{transform:translate(-50%,-1%) rotate(.4deg)}100%{transform:translate(-50%,0) rotate(0deg)}}
+  @keyframes celStamp{0%{opacity:0;transform:rotate(-9deg) scale(2.1)}100%{opacity:1;transform:rotate(-9deg) scale(1)}}
+  @keyframes celCrowd{0%{transform:translateY(16px)}18%{transform:translateY(-3px)}30%{transform:translateY(1px)}45%{transform:translateY(-2px)}60%{transform:translateY(0)}100%{transform:translateY(0)}}
+  @media (prefers-reduced-motion: reduce){
+    .sw-ball,.sw-net{animation:none !important;opacity:0 !important}
+    .sw-word{animation:celIn .3s ease both !important;transform:translateX(-50%)}
+    .cel-dark,.cel-spot,.cel-crowd{animation:celIn .3s ease both !important}
+    .cel-banner{animation:celIn .3s ease both !important;transform:translateX(-50%)}
+    .cel-stamp{animation:celIn .3s ease both !important}
+    .battle-block.land{animation:celIn .3s ease both !important}
+  }
   @media (max-width:560px){ .benches,.v-fives{grid-template-columns:1fr} }
       /* ---------- All30 home door (emblem lockup = home link) ---------- */
       .all30-homebar{background:#0b1220;border-bottom:1px solid rgba(255,255,255,.08)}
@@ -271,7 +324,7 @@
     <div class="sec-head">
       <p class="eyebrow">The featured game</p>
       <h2 id="showdown-h">Starting Five Showdown</h2>
-      <p class="sec-sub">Draft five starters plus a sixth man from the 530 Character Sheets. Every position battle scores 8 categories — PTS, REB, AST, STL, BLK, FG%, 3P%, FT% — off each man's 2025-26 line (career line if he has none). A man with no stat line at all forfeits his battle. Most position battles won takes the game; total categories break a tie. Watch the battles land one at a time, PG to C — and at halftime you get ONE sub: swap your sixth man in for the SF, PF or C battle if he can cover the spot. Seeded fives don't sub in this test build — the halftime sub is your edge.</p>
+      <p class="sec-sub">Draft five starters plus a sixth man from the 530 Character Sheets. Every position battle scores 8 categories — PTS, REB, AST, STL, BLK, FG%, 3P%, FT% — off each man's 2025-26 line (career line if he has none). A man with no stat line at all forfeits his battle. Most position battles won takes the game; total categories break a tie. Watch the battles land one at a time, PG to C. Before the tip you get ONE starting-lineup change: start your sixth man at any slot he can cover (whoever sits becomes your sixth man). And at halftime you get ONE sub: swap your sixth man in for the SF, PF or C battle if he can cover the spot. Seeded fives don't sub in this test build — the pre-game swap and the halftime sub are your edge.</p>
     </div>
 
     <div id="challenge-banner" class="banner hidden" role="status"></div>
@@ -519,8 +572,8 @@ function renderSlots() {
 }
 
 function chipsFor(p) {
-  return '<span class="chips-inline">' + POS_ORDER.map(s =>
-    '<span class="slot-chip' + (eligible(p, s) ? ' can' : '') + (pickTarget === s ? ' now' : '') + '">' + s + '</span>').join('') + '</span>';
+  return '<span class="chips-inline">' + eligibleSlots(p).map(s =>
+    '<span class="slot-chip can' + (pickTarget === s ? ' now' : '') + '">' + s + '</span>').join('') + '</span>';
 }
 function renderPicker() {
   const five = curDraft();
@@ -539,13 +592,13 @@ function renderPicker() {
   });
   list = list.slice(0, 60);
   const head = pickTarget === 'SUB'
-    ? '<p class="empty-note" style="text-align:left;padding:4px 2px">Picking your <b>sixth man</b> — anyone not already in your five. His gold-lit slots are where he can check in at halftime (SF, PF or C only).</p>'
-    : '<p class="empty-note" style="text-align:left;padding:4px 2px">Picking for <b>' + pickTarget + '</b> — a man fills the slots lit gold on his sheet: his real positions, plus one step either way.</p>';
+    ? '<div class="pick-head"><b>Picking your sixth man</b><span>Anyone not already in your five — he covers a future slot, so the whole pool is here. The <span class="lg-gold">gold badge</span> is his real position; his <span class="lg-gold">gold chips</span> are every slot he can honestly cover (his positions, plus one step either way).</span></div>'
+    : '<div class="pick-head"><b>Picking your ' + pickTarget + '</b><span>Only men who can cover ' + pickTarget + ' are listed. The <span class="lg-gold">gold badge</span> is his REAL position — that never changes. <span class="lg-gold">Gold chips</span> = every slot he can cover; the <span class="lg-blue">blue chip</span> is the slot you\'re filling right now.</span></div>';
   $('plist').innerHTML = head + (list.length ? list.map(p => {
     const l = battleLine(p);
     return '<button class="prow" data-pick="' + p.id + '">' +
       (p.img ? '<img src="' + p.img + '" alt="" loading="lazy" onerror="this.style.display=\'none\'">' : '') +
-      '<span class="who"><b>' + esc(p.name) + '</b><span>' + esc(p.abbr) + ' · ' + esc(p.pos) + ' · #' + esc(p.no) + ' · ' + esc(p.ht) + '</span>' + chipsFor(p) + '</span>' +
+      '<span class="who"><b>' + esc(p.name) + '</b><span><span class="pos-badge">' + esc(p.pos) + '</span>' + esc(p.abbr) + ' · #' + esc(p.no) + ' · ' + esc(p.ht) + '</span>' + chipsFor(p) + '</span>' +
       '<span class="line">' + (l ? '<b>' + f1(l.ppg) + '</b> PTS · <b>' + f1(l.rpg) + '</b> REB · <b>' + f1(l.apg) + '</b> AST<br>' + lineTag(p) : 'No stat line<br>forfeits his battle') + '</span></button>';
   }).join('') : '<p class="empty-note">No eligible players match — try another search or team.</p>');
   document.querySelectorAll('#plist [data-pick]').forEach(el => {
@@ -602,7 +655,7 @@ function renderOppArea() {
     let html = '';
     if (challenge) {
       html += '<div class="card" style="margin-top:14px"><h3 style="font-size:19px">You have a challenge on the table</h3>' +
-        '<p class="sec-sub" style="margin-top:6px"><b style="color:var(--text)">' + esc(challenge.name) + '</b> is set as your opponent, locked as sent — their five makes no halftime sub. Draft your five above and run the battle; your halftime sub is your edge.</p>' +
+        '<p class="sec-sub" style="margin-top:6px"><b style="color:var(--text)">' + esc(challenge.name) + '</b> is set as your opponent, locked as sent — their five makes no pre-game change and no halftime sub. Draft your five above and run the battle; your pre-game swap and halftime sub are your edge.</p>' +
         '<div class="five" style="margin-top:10px;font-weight:700;color:var(--muted);line-height:1.6">' + SLOTS.map(s => '<b style="color:var(--text)">' + s + '</b> ' + esc(byId[challenge.five[s]].name) + ' (' + esc(byId[challenge.five[s]].abbr) + ')').join('<br>') +
         (challenge.five.SUB != null ? '<br><b style="color:var(--text)">6TH</b> ' + esc(byId[challenge.five.SUB].name) + ' (bench)' : '') + '</div></div>';
     }
@@ -701,7 +754,7 @@ $('handoff-btn').addEventListener('click', () => {
     const aFive = Object.assign({}, draft), bFive = Object.assign({}, draft2);
     const aName = passP1Name, bn = bName;
     endPassPlay();
-    startBattle({ aName, bName: bn, aFive, bFive, canSubA: true, canSubB: true, label: 'Pass & play' });
+    startBattle({ aName, bName: bn, aFive, bFive, canSubA: true, canSubB: true, preA: true, preB: true, celebrateA: true, celebrateB: true, foeB: false, label: 'Pass & play' });
   });
   $('cancel-pass2').addEventListener('click', endPassPlay);
   renderAll();
@@ -797,6 +850,10 @@ function subStory(side, mv, five) {
   if (!mv) return null;
   return (side === 'a' ? 'Side A' : 'Side B') + ': ' + byId[mv.inId].name + ' in for ' + byId[mv.outId].name + ' at ' + mv.slot + '.';
 }
+function preStory(side, mv) {
+  if (!mv) return null;
+  return (side === 'a' ? 'Side A' : 'Side B') + ': ' + byId[mv.inId].name + ' started at ' + mv.slot + ' — ' + byId[mv.outId].name + ' opened as the sixth man.';
+}
 
 /* ================= battle presentation ================= */
 let B = null;
@@ -832,7 +889,8 @@ function battleShell(ctx) {
     '<div class="vs-line"><b>' + esc(ctx.aName) + '</b> <span>vs</span> <b>' + esc(ctx.bName) + '</b></div>' +
     '<div class="score" id="live-score">0 — 0</div>' +
     '<div class="verdict" id="live-verdict">The battles are about to tip off…</div></div>' +
-    '<div class="benches">' + benchHTML(ctx.aFive, ctx.aName) + benchHTML(ctx.bFive, ctx.bName) + '</div>' +
+    '<div class="benches" id="benches">' + benchHTML(ctx.aFive, ctx.aName) + benchHTML(ctx.bFive, ctx.bName) + '</div>' +
+    '<div id="pregame-area"></div>' +
     '<div id="battle-blocks"></div>' +
     '<div id="halftime-area"></div>' +
     '<div class="row-actions"><button class="btn btn-ghost btn-small" id="skip-btn">Skip to the decision point ▸</button></div>' +
@@ -846,15 +904,64 @@ function liveScoreText() {
 }
 function startBattle(cfg) {
   if (B) B.timers.forEach(clearTimeout);
+  cfg = Object.assign({ preA: !!cfg.canSubA, preB: false, celebrateA: true, celebrateB: false, foeB: true }, cfg);
   B = { cfg, aFive: Object.assign({}, cfg.aFive), bFive: Object.assign({}, cfg.bFive), aOrig: Object.assign({}, cfg.aFive), bOrig: Object.assign({}, cfg.bFive),
-    slotResults: [], halftimeDone: false, subMoveA: null, subMoveB: null, timers: [], finished: false, result: null };
+    slotResults: [], halftimeDone: false, subMoveA: null, subMoveB: null, preMoveA: null, preMoveB: null, pregameDone: false, timers: [], finished: false, result: null };
   $('battle-result').innerHTML = battleShell(cfg);
-  $('skip-btn').addEventListener('click', skipReveal);
+  const sk = $('skip-btn');
+  sk.addEventListener('click', skipReveal);
+  sk.classList.add('hidden');
   $('battle-result').scrollIntoView({ behavior: 'smooth', block: 'start' });
-  B.timers.push(setTimeout(revealStep, 500));
+  doPregame();
+}
+/* ================= pre-game swap ================= */
+function renderBenches() {
+  const el = $('benches');
+  if (el && B) el.innerHTML = benchHTML(B.aFive, B.cfg.aName) + benchHTML(B.bFive, B.cfg.bName);
+}
+function doPregame() { pregameFor('a'); }
+function pregameFor(side) {
+  if (!B || B.finished) return;
+  const isA = side === 'a';
+  const can = isA ? (B.cfg.preA && B.aFive.SUB != null) : (B.cfg.preB && B.bFive.SUB != null);
+  if (!can) { if (isA) pregameFor('b'); else beginReveal(); return; }
+  const five = isA ? B.aFive : B.bFive;
+  const sub = byId[five.SUB];
+  const name = isA ? B.cfg.aName : B.cfg.bName;
+  const opts = SLOTS.filter(s => eligible(sub, s));
+  $('live-verdict').textContent = 'Before the tip — ' + name + ' sets the starting five.';
+  let html = '<div class="halftime pregame"><h3>🏀 Set your starting five — ' + esc(name) + '</h3>' +
+    '<p>One change before tip, or tip it as drafted. Your sixth man <b>' + esc(sub.name) + '</b> (' + esc(sub.abbr) + ' · ' + esc(sub.pos) + ') can start at any slot he can cover. No surprise: whoever sits becomes your sixth man — he\'s the one live for your halftime call.</p><div class="row-actions">';
+  opts.forEach(slot => {
+    html += '<button class="btn btn-gold btn-small" data-pre="' + slot + '">Start ' + esc(lastName(sub.name)) + ' at ' + slot + ' (' + esc(lastName(byId[five[slot]].name)) + ' to the bench)</button>';
+  });
+  if (!opts.length) html += '<p class="empty-note">' + esc(sub.name) + ' can\'t cover any slot in this five — no pre-game change available.</p>';
+  html += '<button class="btn btn-primary btn-small" data-tip="1">Tip it as drafted</button></div></div>';
+  $('pregame-area').innerHTML = html;
+  $('pregame-area').querySelectorAll('[data-pre]').forEach(btn => btn.addEventListener('click', () => {
+    const slot = btn.getAttribute('data-pre');
+    const inId = five.SUB, outId = five[slot];
+    five[slot] = inId; five.SUB = outId;
+    if (isA) B.preMoveA = { slot, outId, inId }; else B.preMoveB = { slot, outId, inId };
+    $('pregame-area').innerHTML = '';
+    renderBenches();
+    if (isA) pregameFor('b'); else beginReveal();
+  }));
+  $('pregame-area').querySelector('[data-tip]').addEventListener('click', () => {
+    $('pregame-area').innerHTML = '';
+    if (isA) pregameFor('b'); else beginReveal();
+  });
+}
+function beginReveal() {
+  if (!B || B.finished) return;
+  B.pregameDone = true;
+  const pa = $('pregame-area'); if (pa) pa.innerHTML = '';
+  const skip = $('skip-btn'); if (skip) skip.classList.remove('hidden');
+  $('live-verdict').textContent = 'Tip-off — the PG battle lands first.';
+  B.timers.push(setTimeout(revealStep, 550));
 }
 function revealStep() {
-  if (!B || B.finished) return;
+  if (!B || B.finished || !B.pregameDone) return;
   const idx = B.slotResults.length;
   if (idx === 2 && !B.halftimeDone) { doHalftime(); return; }
   if (idx >= 5) { finishBattle(); return; }
@@ -866,12 +973,13 @@ function revealStep() {
   const blk = div.firstChild;
   blk.classList.add('land');
   $('battle-blocks').appendChild(blk);
+  celebrateBlock(blk, r, false);
   $('live-score').textContent = liveScoreText();
   $('live-verdict').textContent = 'Battles revealed: ' + B.slotResults.length + ' of 5' + (idx === 1 ? ' — halftime is next.' : '');
   B.timers.push(setTimeout(revealStep, 750));
 }
 function skipReveal() {
-  if (!B || B.finished) return;
+  if (!B || B.finished || !B.pregameDone) return;
   B.timers.forEach(clearTimeout); B.timers = [];
   while (B.slotResults.length < 2) {
     const slot = SLOTS[B.slotResults.length];
@@ -879,7 +987,9 @@ function skipReveal() {
     B.slotResults.push(r);
     const div = document.createElement('div');
     div.innerHTML = blockHTML(r, B.cfg.aName, B.cfg.bName);
-    $('battle-blocks').appendChild(div.firstChild);
+    const blk = div.firstChild;
+    $('battle-blocks').appendChild(blk);
+    celebrateBlock(blk, r, true);
   }
   $('live-score').textContent = liveScoreText();
   if (!B.halftimeDone) { doHalftime(); return; }
@@ -889,9 +999,57 @@ function skipReveal() {
     B.slotResults.push(r);
     const div = document.createElement('div');
     div.innerHTML = blockHTML(r, B.cfg.aName, B.cfg.bName);
-    $('battle-blocks').appendChild(div.firstChild);
+    const blk = div.firstChild;
+    $('battle-blocks').appendChild(blk);
+    celebrateBlock(blk, r, true);
   }
   finishBattle();
+}
+/* ================= celebrations ================= */
+function celebrateBlock(blk, r, fast) {
+  if (!blk || !r || !B) return;
+  if (r.winner === 'draw') {
+    const t = blk.querySelector('.bb-tags');
+    if (t && !t.innerHTML) t.innerHTML = '<span class="tag-even">Even — nobody blinked</span>';
+    return;
+  }
+  const celeb = (r.winner === 'a' && B.cfg.celebrateA) || (r.winner === 'b' && B.cfg.celebrateB);
+  if (!celeb || r.forfeit) return;
+  const d = document.createElement('div');
+  d.className = 'swish' + (fast ? ' fast' : '');
+  d.setAttribute('aria-hidden', 'true');
+  d.innerHTML = '<span class="sw-ball"></span><span class="sw-rim"></span><span class="sw-net"></span><span class="sw-word">SWISH</span>';
+  blk.appendChild(d);
+  setTimeout(() => d.remove(), fast ? 650 : 1150);
+}
+function playWinCelebration(res) {
+  const card = document.querySelector('#verdict-area .verdict-card');
+  if (!card || !B) return;
+  card.classList.add('cel-host');
+  const wName = res.winner === 'a' ? B.cfg.aName : B.cfg.bName;
+  const lName = res.winner === 'a' ? B.cfg.bName : B.cfg.aName;
+  const wPos = res.winner === 'a' ? res.aPos : res.bPos;
+  const lPos = res.winner === 'a' ? res.bPos : res.aPos;
+  const dateStr = new Date().toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' });
+  let heads = '';
+  for (let i = 0; i < 16; i++) {
+    const x = 24 + i * 44, y = 20 + ((i * 7) % 3) * 4;
+    heads += '<circle cx="' + x + '" cy="' + y + '" r="11"/><rect x="' + (x - 13) + '" y="' + (y + 9) + '" width="26" height="22" rx="9"/>';
+  }
+  const layer = document.createElement('div');
+  layer.className = 'celebration';
+  layer.setAttribute('role', 'button');
+  layer.setAttribute('aria-label', 'Dismiss celebration');
+  layer.innerHTML = '<div class="cel-dark"></div><div class="cel-spot"></div>' +
+    '<div class="cel-banner"><div class="cel-banner-in"><span class="cel-kicker">🏆 TO THE RAFTERS — FOR TONIGHT, ANYWAY</span><b>' + esc(wName) + '</b>' +
+    '<span class="cel-sub">Beat ' + esc(lName) + ' ' + wPos + '–' + lPos + ' · ' + esc(dateStr) + '</span></div></div>' +
+    '<div class="cel-stamp">FINAL</div>' +
+    '<div class="cel-crowd"><svg viewBox="0 0 720 60" preserveAspectRatio="none" aria-hidden="true">' + heads + '</svg></div>' +
+    '<span class="cel-skip">Tap to skip</span>';
+  card.appendChild(layer);
+  const kill = () => { layer.classList.add('cel-out'); setTimeout(() => layer.remove(), 340); };
+  layer.addEventListener('click', kill);
+  setTimeout(() => { if (layer.isConnected) kill(); }, 3450);
 }
 function subOptions(side) {
   const five = side === 'a' ? B.aFive : B.bFive;
@@ -927,6 +1085,7 @@ function halftimeFor(side) {
     const mv = { slot, outId: five[slot], inId: five.SUB };
     if (isA) { B.subMoveA = mv; B.aFive[slot] = five.SUB; } else { B.subMoveB = mv; B.bFive[slot] = five.SUB; }
     $('halftime-area').innerHTML = '';
+    renderBenches();
     if (isA && B.cfg.canSubB && B.bFive.SUB != null) halftimeFor('b'); else endHalftime();
   }));
   const ride = $('halftime-area').querySelector('[data-ride]');
@@ -955,8 +1114,10 @@ function finishBattle() {
   flagBlocks(res);
   $('verdict-area').innerHTML = verdictHTML(res, B.cfg, B);
   wireVerdictButtons(res, B.cfg, B);
+  const playerWin = (res.winner === 'a' && B.cfg.celebrateA) || (res.winner === 'b' && B.cfg.celebrateB);
+  if (playerWin) playWinCelebration(res);
   if (!B.cfg.noRecord) {
-    store.battles.unshift({ id: uid(), ts: Date.now(), aName: B.cfg.aName, bName: B.cfg.bName, aFive: B.aOrig, bFive: B.bOrig, playedA: Object.assign({}, B.aFive), playedB: Object.assign({}, B.bFive), subMoveA: B.subMoveA, subMoveB: B.subMoveB, result: res, label: B.cfg.label || '' });
+    store.battles.unshift({ id: uid(), ts: Date.now(), aName: B.cfg.aName, bName: B.cfg.bName, aFive: B.aOrig, bFive: B.bOrig, playedA: Object.assign({}, B.aFive), playedB: Object.assign({}, B.bFive), subMoveA: B.subMoveA, subMoveB: B.subMoveB, preMoveA: B.preMoveA, preMoveB: B.preMoveB, result: res, label: B.cfg.label || '' });
     if (store.battles.length > 40) store.battles.length = 40;
     save(); renderHistory(); renderDash();
   }
@@ -971,11 +1132,12 @@ function flagBlocks(res) {
     if (blk) { blk.classList.add('king'); const t = blk.querySelector('.bb-tags'); t.innerHTML = (t.innerHTML || '') + '<span class="tag-king">👑 King of the Court\'s battle</span>'; }
   }
 }
-function fiveListHTML(five, subMove) {
+function fiveListHTML(five, subMove, preMove) {
   return SLOTS.map(s => {
     const p = byId[five[s]];
     const inOffBench = subMove && subMove.slot === s && subMove.inId === five[s];
-    return '<div class="v-row"><b>' + s + '</b> ' + esc(p.name) + ' <span>(' + esc(p.abbr) + ')</span>' + (inOffBench ? ' <span class="offbench">⬆ off the bench</span>' : '') + '</div>';
+    const preStarted = !inOffBench && preMove && preMove.slot === s && preMove.inId === five[s];
+    return '<div class="v-row"><b>' + s + '</b> ' + esc(p.name) + ' <span>(' + esc(p.abbr) + ')</span>' + (inOffBench ? ' <span class="offbench">⬆ off the bench</span>' : (preStarted ? ' <span class="offbench">⬆ started off the bench</span>' : '')) + '</div>';
   }).join('');
 }
 function verdictHTML(res, cfg, ctx) {
@@ -985,16 +1147,19 @@ function verdictHTML(res, cfg, ctx) {
   let html = '<div class="verdict-card"><p class="kicker">The Verdict</p>' +
     '<div class="v-score">' + esc(cfg.aName) + ' ' + res.aPos + ' — ' + res.bPos + ' ' + esc(cfg.bName) + '</div>' +
     '<p class="v-sub-line">' + (res.winner === 'draw' ? 'A draw.' : (aWin ? esc(cfg.aName) + ' takes it.' : esc(cfg.bName) + ' takes it.')) + ' Position battles ' + res.aPos + '–' + res.bPos + ' · Categories ' + res.aCats + '–' + res.bCats + '.</p>' +
-    '<div class="v-fives"><div><h4>' + esc(cfg.aName) + '</h4>' + fiveListHTML(ctx.aFive || ctx.playedA, ctx.subMoveA) + '</div>' +
-    '<div><h4>' + esc(cfg.bName) + '</h4>' + fiveListHTML(ctx.bFive || ctx.playedB, ctx.subMoveB) + '</div></div>';
+    '<div class="v-fives"><div><h4>' + esc(cfg.aName) + '</h4>' + fiveListHTML(ctx.aFive || ctx.playedA, ctx.subMoveA, ctx.preMoveA) + '</div>' +
+    '<div><h4>' + esc(cfg.bName) + '</h4>' + fiveListHTML(ctx.bFive || ctx.playedB, ctx.subMoveB, ctx.preMoveB) + '</div></div>';
   const tl = turningLine(res);
   if (tl) html += '<p class="v-turn">⚡ ' + esc(tl) + '</p>';
+  const preA = preStory('a', ctx.preMoveA), preB = preStory('b', ctx.preMoveB);
+  if (preA || preB) html += '<p class="v-substory">🔀 Pre-game swap — ' + esc(preA ? preA.replace('Side A', cfg.aName) : '') + (preA && preB ? ' ' : '') + esc(preB ? preB.replace('Side B', cfg.bName) : '') + '</p>';
   if (storyA || storyB) html += '<p class="v-substory">🔄 Halftime sub — ' + esc(storyA ? storyA.replace('Side A', cfg.aName) : '') + (storyA && storyB ? ' ' : '') + esc(storyB ? storyB.replace('Side B', cfg.bName) : '') + '</p>';
-  else html += '<p class="v-substory">No halftime sub — both sides rode their starting fives.</p>';
+  else html += '<p class="v-substory">No halftime sub was made.</p>';
   if (king) html += '<div class="v-king">' + (king.img ? '<img src="' + king.img + '" alt="" onerror="this.style.display=\'none\'">' : '') +
     '<div><span class="tag-king">👑 King of the Court</span><b>' + esc(king.name) + '</b> <span>(' + esc(king.abbr) + ')</span>' +
     '<p>Won the ' + res.king.slot + ' battle by ' + res.king.margin + ' categor' + (res.king.margin === 1 ? 'y' : 'ies') + ' — the biggest winning margin on the floor.</p></div></div>';
   html += '<div class="row-actions"><button class="btn btn-ghost btn-small" data-copyresult>Copy result</button>' +
+    (cfg.foeB && res.winner === 'b' ? '<button class="btn btn-gold btn-small" data-runback>Run it back ↻</button>' : '') +
     (cfg.vsChallenge ? '<button class="btn btn-gold btn-small" data-challengeback>Challenge them back with my five</button>' : '') + '</div>' +
     '<div data-backout></div></div>';
   return html;
@@ -1011,6 +1176,8 @@ function resultText(res, cfg, ctx) {
   });
   const tl = turningLine(res);
   if (tl) lines.push('⚡ ' + tl);
+  const preA = preStory('a', ctx.preMoveA), preB = preStory('b', ctx.preMoveB);
+  if (preA || preB) lines.push('🔀 Pre-game swap — ' + (preA ? preA.replace('Side A', cfg.aName) : '') + (preA && preB ? ' ' : '') + (preB ? preB.replace('Side B', cfg.bName) : ''));
   const storyA = subStory('a', ctx.subMoveA), storyB = subStory('b', ctx.subMoveB);
   if (storyA || storyB) lines.push('🔄 Halftime sub — ' + (storyA ? storyA.replace('Side A', cfg.aName) : '') + (storyA && storyB ? ' ' : '') + (storyB ? storyB.replace('Side B', cfg.bName) : ''));
   if (res.king) { const k = byId[res.king.playerId]; lines.push('👑 King of the Court: ' + k.name + ' (' + k.abbr + ') — won the ' + res.king.slot + ' battle by ' + res.king.margin + '.'); }
@@ -1021,6 +1188,10 @@ function wireVerdictButtons(res, cfg, ctx) {
   const area = $('verdict-area');
   const cp = area.querySelector('[data-copyresult]');
   if (cp) cp.addEventListener('click', () => copyText(resultText(res, cfg, ctx), cp));
+  const rb = area.querySelector('[data-runback]');
+  if (rb) rb.addEventListener('click', () => {
+    startBattle(Object.assign({}, cfg, { aFive: Object.assign({}, ctx.aOrig || ctx.aFive), bFive: Object.assign({}, ctx.bOrig || ctx.bFive) }));
+  });
   const cb = area.querySelector('[data-challengeback]');
   if (cb) cb.addEventListener('click', () => {
     const out = area.querySelector('[data-backout]');
@@ -1111,7 +1282,7 @@ function renderHistory() {
     if (!b) return;
     if (B) B.timers.forEach(clearTimeout);
     B = { cfg: { aName: b.aName, bName: b.bName, label: b.label, vsChallenge: false }, aFive: b.playedA, bFive: b.playedB, aOrig: b.aFive, bOrig: b.bFive,
-      slotResults: b.result.slots, subMoveA: b.subMoveA, subMoveB: b.subMoveB, timers: [], finished: true, result: b.result, halftimeDone: true };
+      slotResults: b.result.slots, subMoveA: b.subMoveA, subMoveB: b.subMoveB, preMoveA: b.preMoveA || null, preMoveB: b.preMoveB || null, timers: [], finished: true, result: b.result, halftimeDone: true, pregameDone: true };
     $('battle-result').innerHTML = battleShell({ aName: b.aName, bName: b.bName, label: b.label, aFive: b.playedA, bFive: b.playedB });
     const skip = $('skip-btn'); if (skip) skip.classList.add('hidden');
     $('battle-blocks').innerHTML = b.result.slots.map(r => blockHTML(r, b.aName, b.bName)).join('');

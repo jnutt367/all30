@@ -325,6 +325,15 @@
       .section-title{position:relative;padding-left:14px}
       .section-title::before{content:"";position:absolute;left:0;top:.14em;bottom:.12em;width:6px;border-radius:3px;background:linear-gradient(180deg,var(--beam),var(--purple-bright))}
       /* ===== /TEAM IDENTITY v1 — SACRAMENTO KINGS ===== */
+      /* ===== TEAM BADGE v1 — SACRAMENTO KINGS =====
+         All30 Team Badges (see all30-brand/TEAM-DESIGN-SYSTEM.md).
+         Our own artwork: initials + team colors + generic motif geometry.
+         No logos, no official wordmarks. Design layer only.
+         Legacy bespoke page: badge floats at the head of .hero-inner. */
+      .all30-badge{float:left;width:84px;height:84px;margin:4px 20px 10px 0;filter:drop-shadow(0 8px 20px rgba(0,0,0,.35))}
+      .all30-badge svg{display:block;width:100%;height:100%}
+      @media (max-width:560px){.all30-badge{width:58px;height:58px;margin:2px 14px 6px 0}}
+      /* ===== /TEAM BADGE v1 — SACRAMENTO KINGS ===== */
     </style>
   </head>
   <body>
@@ -338,6 +347,9 @@
     </div>
     <header class="hero">
       <div class="hero-inner">
+        <!-- TEAM BADGE v1 — SACRAMENTO KINGS -->
+        <div class="all30-badge" role="img" aria-label="Sacramento Kings — All30 team badge"><svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><defs><clipPath id="all30-badge-clip"><circle cx="50" cy="50" r="40"/></clipPath></defs><circle cx="50" cy="50" r="47" fill="#22102f" stroke="#7b3fa8" stroke-width="3"/><g clip-path="url(#all30-badge-clip)"><defs><radialGradient id="all30-badge-glow" cx="50%" cy="-8%" r="85%"><stop offset="0%" stop-color="#a06cd5" stop-opacity="0.6"/><stop offset="55%" stop-color="#7b3fa8" stop-opacity="0.22"/><stop offset="85%" stop-color="#7b3fa8" stop-opacity="0"/></radialGradient></defs><circle cx="50" cy="50" r="40" fill="url(#all30-badge-glow)"/></g><circle cx="50" cy="50" r="40" fill="none" stroke="rgba(255,255,255,.16)" stroke-width="0.75"/><path d="M 75.7 80.6 A 40 40 0 0 0 24.3 80.6" fill="none" stroke="#c39bf0" stroke-width="3" stroke-linecap="round"/><text x="50" y="51" text-anchor="middle" dominant-baseline="central" font-family="Oswald, sans-serif" font-weight="700" font-size="30" letter-spacing="1" fill="#a06cd5">SAC</text></svg></div>
+        <!-- /TEAM BADGE v1 -->
         <p class="city">Sacramento</p>
         <h1>Kings <span>Roster</span> Breakdown</h1>
         <p class="sub">Player by player — career line and 2025-26 season for all 18 Kings, in the full stat format: GP, MPG, PPG, RPG, APG, SPG, BPG and shooting splits. Every King is a character sheet: official headshot and headline line up front, the full sheet one tap down. Pick any two and compare them head-to-head.</p>

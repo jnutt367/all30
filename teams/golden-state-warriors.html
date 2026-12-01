@@ -202,6 +202,24 @@
         .all30-brand .all30-mark{height:50px}
         .all30-brand .all30-word{height:32px}
       }
+      /* ===== TEAM IDENTITY v1 — GOLDEN STATE WARRIORS · motif: Bridge cables =====
+         All30 Team Design System (see all30-brand/TEAM-DESIGN-SYSTEM.md).
+         Design layer only: palette + typography + generic pattern.
+         No logos, no official wordmarks — color, type and pattern only. */
+      .hero{background:linear-gradient(158deg,#122c5e 0%,#081831 55%,#030a18 100%)}
+      .hero::before{background:repeating-linear-gradient(100deg,transparent 0 63px,rgba(255,199,44,.10) 63px 64.5px),repeating-linear-gradient(80deg,transparent 0 63px,rgba(255,255,255,.05) 63px 64px)}
+      .hero::after{height:6px;background:linear-gradient(90deg,#1d428a 0%,#ffc72c 100%)}
+      .hero-in{padding:46px 20px 40px}
+      .hero h1{font-size:clamp(3.05rem,8.6vw,5.9rem);letter-spacing:.005em;text-shadow:0 4px 28px rgba(0,0,0,.38)}
+      .hero h1 .blue{color:#4a7dd4}
+      .hero .sub{color:#c2d2ee}
+      .section-head{position:relative;padding-left:16px}
+      .section-head::before{content:"";position:absolute;left:0;top:.16em;bottom:.14em;width:6px;border-radius:3px;background:linear-gradient(180deg,#4a7dd4,#1d428a)}
+      thead th{background:#0d2148;color:#fff;border-bottom:3px solid #ffc72c}
+      thead th .dir{color:#4a7dd4}
+      thead th button:hover{color:#4a7dd4}
+      @media (max-width:560px){.hero-in{padding:36px 20px 32px}}
+      /* ===== /TEAM IDENTITY v1 — GOLDEN STATE WARRIORS ===== */
     </style>
   </head>
   <body>

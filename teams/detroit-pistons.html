@@ -202,6 +202,24 @@
         .all30-brand .all30-mark{height:50px}
         .all30-brand .all30-word{height:32px}
       }
+      /* ===== TEAM IDENTITY v1 — DETROIT PISTONS · motif: Speed lines =====
+         All30 Team Design System (see all30-brand/TEAM-DESIGN-SYSTEM.md).
+         Design layer only: palette + typography + generic pattern.
+         No logos, no official wordmarks — color, type and pattern only. */
+      .hero{background:linear-gradient(158deg,#0a1e42 0%,#060f24 55%,#03060f 100%)}
+      .hero::before{background:repeating-linear-gradient(0deg,transparent 0 30px,rgba(255,255,255,.05) 30px 32px),linear-gradient(100deg,transparent 60%,rgba(200,16,46,.12) 88%,transparent 100%)}
+      .hero::after{height:6px;background:linear-gradient(90deg,#c8102e 0%,#1d42ba 100%)}
+      .hero-in{padding:46px 20px 40px}
+      .hero h1{font-size:clamp(3.05rem,8.6vw,5.9rem);letter-spacing:.005em;text-shadow:0 4px 28px rgba(0,0,0,.38)}
+      .hero h1 .blue{color:#ef4763}
+      .hero .sub{color:#c3cfe8}
+      .section-head{position:relative;padding-left:16px}
+      .section-head::before{content:"";position:absolute;left:0;top:.16em;bottom:.14em;width:6px;border-radius:3px;background:linear-gradient(180deg,#ef4763,#c8102e)}
+      thead th{background:#0e2150;color:#fff;border-bottom:3px solid #c8102e}
+      thead th .dir{color:#ef4763}
+      thead th button:hover{color:#ef4763}
+      @media (max-width:560px){.hero-in{padding:36px 20px 32px}}
+      /* ===== /TEAM IDENTITY v1 — DETROIT PISTONS ===== */
     </style>
   </head>
   <body>

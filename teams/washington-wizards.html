@@ -197,6 +197,24 @@
         .all30-brand .all30-mark{height:50px}
         .all30-brand .all30-word{height:32px}
       }
+      /* ===== TEAM IDENTITY v1 — WASHINGTON WIZARDS · motif: Stars & bars =====
+         All30 Team Design System (see all30-brand/TEAM-DESIGN-SYSTEM.md).
+         Design layer only: palette + typography + generic pattern.
+         No logos, no official wordmarks — color, type and pattern only. */
+      .hero{background:linear-gradient(158deg,#0a2450 0%,#04122e 55%,#02081a 100%)}
+      .hero::before{background:repeating-linear-gradient(0deg,transparent 0 62px,rgba(227,24,55,.14) 62px 66px,transparent 66px 73px,rgba(227,24,55,.14) 73px 77px,transparent 77px 140px),radial-gradient(rgba(255,255,255,.13) 1.5px,transparent 2px)}
+      .hero::before{background-size:auto,30px 30px}
+      .hero::after{height:6px;background:linear-gradient(90deg,#c8102e 0%,#e31837 100%)}
+      .hero-in{padding:46px 20px 40px}
+      .hero h1{font-size:clamp(3.05rem,8.6vw,5.9rem);letter-spacing:.005em;text-shadow:0 4px 28px rgba(0,0,0,.38)}
+      .hero .sub{color:#c9d6ee}
+      .section-head{position:relative;padding-left:16px}
+      .section-head::before{content:"";position:absolute;left:0;top:.16em;bottom:.14em;width:6px;border-radius:3px;background:linear-gradient(180deg,#ff4d6a,#c8102e)}
+      thead th{background:#002b5c;color:#fff;border-bottom:3px solid #e31837}
+      thead th .dir{color:#ff4d6a}
+      thead th button:hover{color:#ff4d6a}
+      @media (max-width:560px){.hero-in{padding:36px 20px 32px}}
+      /* ===== /TEAM IDENTITY v1 — WASHINGTON WIZARDS ===== */
     </style>
   </head>
   <body>

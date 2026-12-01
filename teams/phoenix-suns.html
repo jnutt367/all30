@@ -202,6 +202,24 @@
         .all30-brand .all30-mark{height:50px}
         .all30-brand .all30-word{height:32px}
       }
+      /* ===== TEAM IDENTITY v1 — PHOENIX SUNS · motif: Sunburst =====
+         All30 Team Design System (see all30-brand/TEAM-DESIGN-SYSTEM.md).
+         Design layer only: palette + typography + generic pattern.
+         No logos, no official wordmarks — color, type and pattern only. */
+      .hero{background:linear-gradient(158deg,#2a0f45 0%,#170731 55%,#0a0216 100%)}
+      .hero::before{background:repeating-conic-gradient(from -90deg at 86% 118%,rgba(240,125,42,.11) 0deg 6deg,transparent 6deg 15deg)}
+      .hero::after{height:6px;background:linear-gradient(90deg,#5b2d81 0%,#e56020 100%)}
+      .hero-in{padding:46px 20px 40px}
+      .hero h1{font-size:clamp(3.05rem,8.6vw,5.9rem);letter-spacing:.005em;text-shadow:0 4px 28px rgba(0,0,0,.38)}
+      .hero h1 .blue{color:#f07d2a}
+      .hero .sub{color:#e2d2f2}
+      .section-head{position:relative;padding-left:16px}
+      .section-head::before{content:"";position:absolute;left:0;top:.16em;bottom:.14em;width:6px;border-radius:3px;background:linear-gradient(180deg,#f07d2a,#5b2d81)}
+      thead th{background:#2a0f45;color:#fff;border-bottom:3px solid #e56020}
+      thead th .dir{color:#f07d2a}
+      thead th button:hover{color:#f07d2a}
+      @media (max-width:560px){.hero-in{padding:36px 20px 32px}}
+      /* ===== /TEAM IDENTITY v1 — PHOENIX SUNS ===== */
     </style>
   </head>
   <body>

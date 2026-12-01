@@ -206,6 +206,26 @@
         .all30-brand .all30-mark{height:50px}
         .all30-brand .all30-word{height:32px}
       }
+      /* ===== TEAM IDENTITY v1 — PHILADELPHIA 76ERS · motif: Star field =====
+         All30 Team Design System (see all30-brand/TEAM-DESIGN-SYSTEM.md).
+         Design layer only: palette + typography + generic pattern.
+         No logos, no official wordmarks — color, type and pattern only. */
+      .hero{background:linear-gradient(158deg,#0d3d6b 0%,#04182e 55%,#020a14 100%)}
+      .hero::before{background:radial-gradient(rgba(255,255,255,.17) 1.6px,transparent 2.1px),radial-gradient(rgba(255,255,255,.10) 1.1px,transparent 1.6px)}
+      .hero::before{background-size:34px 34px,46px 46px}
+      .hero::before{background-position:0 0,17px 21px}
+      .hero::after{height:6px;background:linear-gradient(90deg,#006bb6 0%,#ed174c 100%)}
+      .hero-in{padding:46px 20px 40px}
+      .hero h1{font-size:clamp(3.05rem,8.6vw,5.9rem);letter-spacing:.005em;text-shadow:0 4px 28px rgba(0,0,0,.38)}
+      .hero h1 .blue{color:#3ea6ec}
+      .hero .sub{color:#c2d9ee}
+      .section-head{position:relative;padding-left:16px}
+      .section-head::before{content:"";position:absolute;left:0;top:.16em;bottom:.14em;width:6px;border-radius:3px;background:linear-gradient(180deg,#3ea6ec,#006bb6)}
+      thead th{background:#004a7d;color:#fff;border-bottom:3px solid #ed174c}
+      thead th .dir{color:#3ea6ec}
+      thead th button:hover{color:#3ea6ec}
+      @media (max-width:560px){.hero-in{padding:36px 20px 32px}}
+      /* ===== /TEAM IDENTITY v1 — PHILADELPHIA 76ERS ===== */
     </style>
   </head>
   <body>

@@ -205,6 +205,24 @@
         .all30-brand .all30-mark{height:50px}
         .all30-brand .all30-word{height:32px}
       }
+      /* ===== TEAM IDENTITY v1 — TORONTO RAPTORS · motif: Claw slashes =====
+         All30 Team Design System (see all30-brand/TEAM-DESIGN-SYSTEM.md).
+         Design layer only: palette + typography + generic pattern.
+         No logos, no official wordmarks — color, type and pattern only. */
+      .hero{background:linear-gradient(158deg,#2e0612 0%,#170509 55%,#0a0204 100%)}
+      .hero::before{background:repeating-linear-gradient(115deg,transparent 0 56px,rgba(206,17,65,.17) 56px 64px,transparent 64px 71px,rgba(206,17,65,.11) 71px 76px,transparent 76px 128px)}
+      .hero::after{height:6px;background:linear-gradient(90deg,#ce1141 0%,#ff5c85 100%)}
+      .hero-in{padding:46px 20px 40px}
+      .hero h1{font-size:clamp(3.05rem,8.6vw,5.9rem);letter-spacing:.005em;text-shadow:0 4px 28px rgba(0,0,0,.38)}
+      .hero h1 .blue{color:#ff5c85}
+      .hero .sub{color:#f2c3cd}
+      .section-head{position:relative;padding-left:16px}
+      .section-head::before{content:"";position:absolute;left:0;top:.16em;bottom:.14em;width:6px;border-radius:3px;background:linear-gradient(180deg,#ff5c85,#ce1141)}
+      thead th{background:#8a0b2c;color:#fff;border-bottom:3px solid #bd8f4e}
+      thead th .dir{color:#ff5c85}
+      thead th button:hover{color:#ff5c85}
+      @media (max-width:560px){.hero-in{padding:36px 20px 32px}}
+      /* ===== /TEAM IDENTITY v1 — TORONTO RAPTORS ===== */
     </style>
   </head>
   <body>

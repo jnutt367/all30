@@ -314,6 +314,17 @@
         .all30-brand .all30-mark{height:50px}
         .all30-brand .all30-word{height:32px}
       }
+      /* ===== TEAM IDENTITY v1 — SACRAMENTO KINGS · motif: The Beam =====
+         All30 Team Design System (see all30-brand/TEAM-DESIGN-SYSTEM.md).
+         Design layer only: palette + typography + generic pattern.
+         No logos, no official wordmarks — color, type and pattern only.
+         Legacy bespoke page: light-touch block (hero drench + beam glow +
+         section-title accent); its own beam, fonts and table head stand. */
+      .hero{background:linear-gradient(160deg,#4a2569 0%,#3d1c59 55%,#22102f 100%)}
+      .hero::before{content:"";position:absolute;inset:0;background:radial-gradient(46% 62% at 50% -6%,rgba(195,155,240,.32),transparent 70%);pointer-events:none}
+      .section-title{position:relative;padding-left:14px}
+      .section-title::before{content:"";position:absolute;left:0;top:.14em;bottom:.12em;width:6px;border-radius:3px;background:linear-gradient(180deg,var(--beam),var(--purple-bright))}
+      /* ===== /TEAM IDENTITY v1 — SACRAMENTO KINGS ===== */
     </style>
   </head>
   <body>

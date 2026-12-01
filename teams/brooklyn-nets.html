@@ -206,6 +206,23 @@
         .all30-brand .all30-mark{height:50px}
         .all30-brand .all30-word{height:32px}
       }
+      /* ===== TEAM IDENTITY v1 — BROOKLYN NETS · motif: Borough grid =====
+         All30 Team Design System (see all30-brand/TEAM-DESIGN-SYSTEM.md).
+         Design layer only: palette + typography + generic pattern.
+         No logos, no official wordmarks — color, type and pattern only. */
+      .hero{background:linear-gradient(158deg,#1c1c1c 0%,#060606 55%,#000000 100%)}
+      .hero::before{background:repeating-linear-gradient(90deg,transparent 0 58px,rgba(255,255,255,.06) 58px 60px),repeating-linear-gradient(0deg,transparent 0 58px,rgba(255,255,255,.055) 58px 60px)}
+      .hero::after{height:6px;background:linear-gradient(90deg,#3d3d3d 0%,#8a8d8f 100%)}
+      .hero-in{padding:46px 20px 40px}
+      .hero h1{font-size:clamp(3.05rem,8.6vw,5.9rem);letter-spacing:.005em;text-shadow:0 4px 28px rgba(0,0,0,.38)}
+      .hero .sub{color:#d7d7d7}
+      .section-head{position:relative;padding-left:16px}
+      .section-head::before{content:"";position:absolute;left:0;top:.16em;bottom:.14em;width:6px;border-radius:3px;background:linear-gradient(180deg,#ffffff,#3d3d3d)}
+      thead th{background:#111111;color:#fff;border-bottom:3px solid #8a8d8f}
+      thead th .dir{color:#ffffff}
+      thead th button:hover{color:#ffffff}
+      @media (max-width:560px){.hero-in{padding:36px 20px 32px}}
+      /* ===== /TEAM IDENTITY v1 — BROOKLYN NETS ===== */
     </style>
   </head>
   <body>
